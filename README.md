@@ -1,1 +1,1 @@
-CCB House Map 是一个适用于室内的内容型模组，新增了一个叫作
+Re-Connection Chat 是一个聊天系统模组。

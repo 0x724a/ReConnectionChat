@@ -282,14 +282,14 @@ publishMods {
     type = BETA
     displayName = "${property("mod.name")} ${property("mod.version")} for ${stonecutter.current.version} NeoForge"
     version = "${property("mod.version")}+${property("deps.minecraft")}-" + loaderName
-    if (sc.eval(sc.current.version, "1.21.1"))
+    if (sc.eval(sc.current.version, "26.1"))
         changelog = provider { rootProject.file("CHANGELOG.md").readText() }
     else changelog = ""
 
     modLoaders.add(loaderName)
 
     github {
-        repository = "0x724a/ccb"
+        repository = "0x724a/CCBHouseMap"
         if (providers.environmentVariable("GITHUB_API_TOKEN").isPresent) {
             accessToken = providers.environmentVariable("GITHUB_API_TOKEN")
         } else accessToken = env.GITHUB_API_TOKEN.orNull()
@@ -325,7 +325,7 @@ modrinth {
     versionName.set("${property("mod.name")} ${property("mod.version")} for ${stonecutter.current.version} NeoForge")
     versionNumber.set("${property("mod.version")}+${property("deps.minecraft")}-" + "neo")
 
-    if (sc.eval(sc.current.version, "1.21.1"))
+    if (sc.eval(sc.current.version, "26.1"))
         changelog = provider { rootProject.file("CHANGELOG.md").readText() }
     else changelog = ""
 
@@ -340,8 +340,8 @@ modrinth {
     gameVersions.addAll(additionalVersions)
 
     dependencies {
-        if (sc.eval(sc.current.version, "!=1.21.5 <1.21.11"))
-            optional.project("modern-ui")
+//        if (sc.eval(sc.current.version, "!=1.21.5 <1.21.11"))
+//            optional.project("modern-ui")
     }
 }
 
@@ -375,7 +375,7 @@ tasks.register<TaskPublishCurseForge>("curseforge") {
 
     mainFile.displayName = "${project.property("mod.name")} ${project.property("mod.version")} for ${stonecutter.current.version} NeoForge"
     version = "${project.property("mod.version")}+${project.property("deps.minecraft")}-" + loaderName
-    if (sc.eval(sc.current.version, "1.21.1"))
+    if (sc.eval(sc.current.version, "26.1"))
          mainFile.changelog = provider { rootProject.file("CHANGELOG.md").readText() }
     else mainFile.changelog = ""
 
