@@ -1,0 +1,6 @@
+["26.1+neoforge"]
+deps.minecraft="26.1.2"
+deps.neoforge="26.1.2.37-beta"
+
+publish.additionalVersions="26.1.1,26.1"
+

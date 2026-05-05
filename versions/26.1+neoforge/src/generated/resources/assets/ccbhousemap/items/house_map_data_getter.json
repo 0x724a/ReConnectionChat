@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "ccbhousemap:item/house_map_data_getter"
+  }
+}

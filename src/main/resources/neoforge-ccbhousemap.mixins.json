@@ -1,0 +1,14 @@
+{
+  "package": "org.infpancakefactory.ccb.housemap.mixin",
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_8",
+  "plugin": "org.infpancakefactory.ccb.housemap.mixin.ModMixinPlugin",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+  ],
+  "client": [
+  ]
+}
