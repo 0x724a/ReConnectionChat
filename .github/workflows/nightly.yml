@@ -36,7 +36,7 @@ jobs:
 
       - run: chmod +x ./gradlew
 
-      - run: ./gradlew publish
+      - run: ./gradlew build
 
       - uses: actions/upload-artifact@v4
         with:
